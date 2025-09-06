@@ -44,6 +44,11 @@ Para esto, se enlistan los siguientes criterios verificables:
 * No se puede crear un evento con `(nombre, fecha, categoría)` existente.
 * Los filtros devuelven exactamente los `eventos` que **cumplen el criterio** de búsqueda.
 * Se permitirán ventas solo si `cupos > 0` y devoluciones sin superar `cupos_max`.
+* El reporte muestra tres métricas correctas con datos de prueba.
+* Solo el usuario autenticado puede hacer cambios (CRUs/ventas/devoluciones).
+* Se generan logs por cada operación significativa.
+
+
 
 
 
