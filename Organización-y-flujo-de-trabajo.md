@@ -1,0 +1,4 @@
+Para la realización de la tarea decidimos utilizar lo que llamamos **mini Git Flow** como flujo de trabajo. Esta es una versión simplificada de Git Flow, la cual nos fue sugerida por ChatGPT para poder mantener nuestro trabajo práctico, pero organizado, separando la versión de producción (rama `main`) de la de desarrollo (rama `develop`). Aquí se conservan solo tres tipos de ramas: las ya mencionadas anteriormente y las ramas de tipo `feature`. Estas nos permitirán trabajar en cada funcionalidad, sin pisar el código del otro, aplicar buenas prácticas (uso de PRs, revisión y ramas separadas) y mantener la rama `main` limpia y estable como lo hace Git Flow.
+
+Nos organizamos de la siguiente manera:
+* Creamos un espacio de trabajo en Slack conectado al repositorio de la tarea para visualizar los cambios.
