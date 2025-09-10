@@ -18,6 +18,7 @@ Finalmente, al terminar todas las funcionalidades, se valida la aplicación comp
 
 ## Evidencia
 
+### Uso de Slack
 Creación de espacio de trabajo en Slack
 
 <img width="1316" height="645" alt="image" src="https://github.com/user-attachments/assets/7919f8f3-4e29-4784-95e2-06ac069a4401" />
@@ -32,3 +33,11 @@ Commits y merge en Slack
 
 <img width="450" height="240" alt="image" src="https://github.com/user-attachments/assets/3179bc76-5575-4022-917f-8350aa352fab" />
 
+### Uso de mini GitFlow
+
+<img width="908" height="625" alt="image" src="https://github.com/user-attachments/assets/7e8b5e14-6df8-4928-a163-7ba2f0f631de" />
+
+<img width="1089" height="667" alt="image" src="https://github.com/user-attachments/assets/b0559819-48de-4f4b-92ed-ae44ac4ba386" />
+
+
+### Protección de ramas
