@@ -1,4 +1,17 @@
-Para la realización de la tarea decidimos utilizar lo que llamamos **mini Git Flow** como flujo de trabajo. Esta es una versión simplificada de Git Flow, la cual nos fue sugerida por ChatGPT para poder mantener nuestro trabajo práctico, pero organizado, separando la versión de producción (rama `main`) de la de desarrollo (rama `develop`). Aquí se conservan solo tres tipos de ramas: las ya mencionadas anteriormente y las ramas de tipo `feature`. Estas nos permitirán trabajar en cada funcionalidad, sin pisar el código del otro, aplicar buenas prácticas (uso de PRs, revisión y ramas separadas) y mantener la rama `main` limpia y estable como lo hace Git Flow.
+## Organización y Flujo de Trabajo
 
-Nos organizamos de la siguiente manera:
-* Creamos un espacio de trabajo en Slack conectado al repositorio de la tarea para visualizar los cambios.
+Para la realización de la tarea decidimos utilizar un **mini Git Flow** como flujo de trabajo. Esta es una versión simplificada de Git Flow, que nos permite mantener la organización sin complejidad innecesaria, separando la versión de producción de la de desarrollo. Esta fue sugerida por ChatGPT, pues no conocíamos mucho acerca de los flujos de trabajo.
+
+Las ramas que se consideran en este flujo de trabajo son:
+- `main`: Rama estable, siempre contiene la última versión funcional del proyecto.
+- `develop`: Rama de integración donde se van uniendo los avances de las distintas funcionalidades.
+- `feature/*`: Ramas temporales para desarrollar cada funcionalidad en forma aislada (ej: `feature/storage`, `feature/crud-eventos`).
+
+De esta manera, cada integrante del equipo trabaja en su propia rama `feature/`, evitando sobrescribir el trabajo del otro. 
+Cuando una funcionalidad está lista, se genera un **Pull Request (PR)** hacia la rama `develop`. El compañero revisa el código que hizo el otro y lo prueba manualmente antes de aprobar el merge.  
+
+Finalmente, al terminar todas las funcionalidades, se valida la aplicación completa (pruebas integradas) y se hace el *merge* de la rama `develop` hacia la rama `main` junto con el tag de versión estable.
+
+### Herramientas de colaboración utilizadas
+- **Slack**: espacio de comunicación conectado al repositorio para recibir notificaciones de commits y PRs.
+- **GitHub**: repositorio central, con manejo de ramas y PRs para la revisión de código.
