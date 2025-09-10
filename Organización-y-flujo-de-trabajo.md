@@ -16,6 +16,9 @@ Finalmente, al terminar todas las funcionalidades, se valida la aplicación comp
 - **Slack**: espacio de comunicación conectado al repositorio para recibir notificaciones de commits y PRs.
 - **GitHub**: repositorio central, con manejo de ramas y PRs para la revisión de código.
 
+***
+
+
 ## Evidencia
 
 ### Uso de Slack
@@ -40,4 +43,20 @@ Commits y merge en Slack
 <img width="1089" height="667" alt="image" src="https://github.com/user-attachments/assets/b0559819-48de-4f4b-92ed-ae44ac4ba386" />
 
 
+***
+
+
 ### Protección de ramas
+
+Para garantizar la estabilidad del código, se aplicaron las siguientes reglas en GitHub:
+* No se debe hacer push directo a la rama main ni develop.
+* Se debe realizar Pull Request (PR) para fusionar los cambios en las main y develop.
+* Antes de hacer Pull Request el feature que se quiere fusionar debe ser probado por el que lo realizó.
+* Antes de aprobar los cambios el otro debe revisarlos.
+* Antes de hacer aprobar los cambios, el otro compañero debe probar el feature.
+
+## Convenciones utilizadas para Commits y Ramas
+
+Para las ramas feature/*, se utilizó el siguiente formato:
+
+feat(feature): descripción breve
