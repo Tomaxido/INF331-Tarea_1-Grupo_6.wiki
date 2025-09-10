@@ -2,7 +2,7 @@
 Una productora local nos ha solicitado una aplicación sencilla para gestionar las entradas de sus micro-eventos. Nos piden algo práctico y funcional que les permita cargar eventos, vender y devolver entradas, y ver un resumen claro de lo que viene y de lo que ya está agotado. La aplicación debe ser simple de operar y estar protegida por un inicio de sesión básico.
 
 
-##Preguntas de Verificación y Validación
+## Preguntas de Verificación y Validación
 1. ¿Cómo especificarías mejor el requerimiento? (Validación)
 Primero, es importante pensar en cuál es el objetivo de negocio. De este modo definimos que la productora quiere gestionar eventos pequeños (charlas/ talleres/ shows), registrar sus ventas/devoluciones y ver un resumen simple.
 
