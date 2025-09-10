@@ -31,7 +31,7 @@ Hacernos esta pregunta nos sirvió para poder detectar los posibles problemas en
 
 * **Persistencia simulada**: Se utilizarán listas y diccionarios en memoria.
 
-Con estos nuevos requerimientos, podemos crear una herramienta práctica y simple de operar y, que se ajusta a la realidad del cliente (la productora). De esta manera, al comparar lo que se pedía inicialmente con la realidad del problema a resolver, es que validamos los nuevos requisitos, asegurando que lo que haga el sistema tenga sentido y sea lo esperado para la productora.
+Con estos nuevos requerimientos, podemos crear una herramienta práctica y simple de operar en Python, que se ajusta a la realidad del cliente (la productora). De esta manera, al comparar lo que se pedía inicialmente con la realidad del problema a resolver, es que validamos los nuevos requisitos, asegurando que lo que haga el sistema tenga sentido y sea lo esperado para la productora.
 
 2. ¿Cómo asegurar que el programa cumpla el requerimiento? (Verificación)
 Para asegurar que el programa cumpla los requerimientos, **debemos verificarlos**. La verificación consiste en asegurarse de que el software cumple con los requisitos especificados. Es por esto que debemos confirmar que la aplicación a lo definido en su diseño y documentación. Así, nos hicimos la siguiente pregunta clave:
