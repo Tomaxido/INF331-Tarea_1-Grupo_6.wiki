@@ -15,3 +15,20 @@ Finalmente, al terminar todas las funcionalidades, se valida la aplicación comp
 ### Herramientas de colaboración utilizadas
 - **Slack**: espacio de comunicación conectado al repositorio para recibir notificaciones de commits y PRs.
 - **GitHub**: repositorio central, con manejo de ramas y PRs para la revisión de código.
+
+## Evidencia
+
+Creación de espacio de trabajo en Slack
+
+<img width="1316" height="645" alt="image" src="https://github.com/user-attachments/assets/7919f8f3-4e29-4784-95e2-06ac069a4401" />
+
+Pull request en Slack
+
+<img width="971" height="644" alt="image" src="https://github.com/user-attachments/assets/6cb9098d-b6fa-4531-9cf3-2f1d85f292f7" />
+
+Commits y merge en Slack
+
+<img width="616" height="317" alt="image" src="https://github.com/user-attachments/assets/0183b931-e91c-4a40-b57c-d90073dc71e9" />
+
+<img width="450" height="240" alt="image" src="https://github.com/user-attachments/assets/3179bc76-5575-4022-917f-8350aa352fab" />
+
