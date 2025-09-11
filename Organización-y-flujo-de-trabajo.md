@@ -55,7 +55,63 @@ Para garantizar la estabilidad del código, se aplicaron las siguientes reglas e
 * Antes de aprobar los cambios el otro debe revisarlos.
 * Antes de hacer aprobar los cambios, el otro compañero debe probar el feature.
 
+***
+
 ### Manejo de Logs
+
+Para asegurar trazabilidad y diagnóstico sin contaminar la consola, aplicamos la siguiente política de logging en el proyecto.
+
+* **Niveles de log usados**
+  Utilizamos los niveles estándar de Python: `DEBUG`, `INFO`, `WARNING`, `ERROR` y `CRITICAL`.
+
+  * Operaciones correctas de negocio → `INFO` (altas, ediciones, ventas, devoluciones, guardados).
+  * Validaciones que bloquean una acción → `WARNING` (duplicados, cupos en cero, devolución sobre tope).
+  * Errores inesperados/excepciones → `ERROR` o `CRITICAL`.
+
+* **Salida en consola (ruido mínimo)**
+  La interfaz por consola muestra mensajes funcionales con `print()` (éxitos y errores amigables).
+  *(Opcional)* Si activamos un `StreamHandler`, la consola sólo mostrará `WARNING` y superiores, para evitar ruido en desarrollo.
+
+* **Archivo de logs**
+  Todos los eventos (`INFO` y superiores) se persisten en **`app.log`** (raíz del proyecto).
+  `app.log` está **ignorado en Git** para no versionar información operativa.
+
+* **Librería utilizada**
+  Se usa la librería estándar **`logging`** de Python con un `logger` llamado `event_cli`.
+
+* **Formato de logs**
+  Formato estructurado con fecha y nivel:
+
+  ```
+  %(asctime)s - %(levelname)s - %(message)s
+  ```
+
+  Ejemplos:
+
+  ```
+  2025-09-10 21:10:45,812 - INFO    - Evento creado: ('charla1','2025-02-20','charlas')
+  2025-09-10 21:12:03,041 - WARNING - Venta rechazada (sin cupos): ('showX','2025-03-01','shows')
+  2025-09-10 21:14:20,559 - ERROR   - Excepción al guardar data.json: [Errno 13] Permission denied
+  ```
+
+* **Buenas prácticas**
+
+  * Mensaje corto, claro y accionable.
+  * Incluir **contexto mínimo** (nombre/fecha/categoría del evento o la operación).
+  * **No** registrar datos sensibles (contraseñas, tokens, PII).
+
+### Implementación actual (resumen técnico)
+
+* **Configuración**: `src/logging_conf.py`
+
+  * `logger` = `event_cli`, nivel `INFO`.
+  * `FileHandler` → `app.log` (UTF-8) con el formato indicado.
+* **Uso**:
+
+  * `events.py`: crear/editar/eliminar/duplicados.
+  * `sales.py`: vender/devolver y restricciones.
+  * `storage.py`: cargar/guardar.
+  * `cli.py`: login y acciones del menú.
 
 ***
 
