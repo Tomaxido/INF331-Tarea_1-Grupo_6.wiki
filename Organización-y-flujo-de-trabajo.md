@@ -55,8 +55,11 @@ Para garantizar la estabilidad del código, se aplicaron las siguientes reglas e
 * Antes de aprobar los cambios el otro debe revisarlos.
 * Antes de hacer aprobar los cambios, el otro compañero debe probar el feature.
 
-## Convenciones utilizadas para Commits y Ramas
+### Manejo de Logs
+
+### Convenciones utilizadas para Commits y Ramas
 
 Para las ramas feature/*, se utilizó el siguiente formato:
 
 feat(feature): descripción breve
+
