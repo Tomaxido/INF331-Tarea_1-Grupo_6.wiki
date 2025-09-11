@@ -44,7 +44,7 @@ En base a los requerimientos definimos las siguientes pruebas:
 
 Cada uno preparó sus casos de prueba, los cuales se probaron individualmente en el feature que programó del software.
 
-* **Ciclo de pruebas 2 ** (Segunda ejecución de conjunto de pruebas):
+* **Ciclo de pruebas 2** (Segunda ejecución de conjunto de pruebas):
 
 Cada uno preparó sus casos de prueba para probar el feature del otro.
 
