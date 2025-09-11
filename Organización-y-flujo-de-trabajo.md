@@ -61,9 +61,14 @@ Para garantizar la estabilidad del código, se aplicaron las siguientes reglas e
 
 ### Convenciones utilizadas para Commits y Ramas
 
-Para las ramas feature/*, se utilizó el siguiente formato:
+Se utilizó el siguiente formato:
 
-feat(feature): descripción breve
+- `feat(feature): ...` nueva funcionalidad.
+- `fix: ...` corrección de bug.
+- `docs: ...` documentación.
+- `chore: ...` tareas de mantenimiento (p. ej., logger, .gitignore).
+- `refactor: ...` cambios internos sin alterar comportamiento.
+- `test: ...` prueba.
 
 ***
 
