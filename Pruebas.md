@@ -59,7 +59,8 @@ Los detalles de la evidencia de las pruebas se encuentran en los PR (estos conti
 ***
 ### Greentest
 
-* Ejecutamos un Ciclo de Pruebas en Greentest, se le envió invitación al profesor para formar parte del proyecto como miembro a su correo:
+* Ejecutamos un Ciclo de Pruebas en Greentest, se le envió invitación al profesor para formar parte del proyecto como miembro a su correo: oscar.reyes@usm.cl
+
 <img width="1919" height="990" alt="image" src="https://github.com/user-attachments/assets/832dc376-1de1-4886-b220-2590f56d73e9" />
 <img width="457" height="486" alt="image" src="https://github.com/user-attachments/assets/f8fc59b3-ca5a-4400-9a94-dab79b010809" />
 
