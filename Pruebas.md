@@ -47,3 +47,13 @@ Cada uno preparó sus casos de prueba, los cuales se probaron individualmente en
 * **Ciclo de pruebas 2 ** (Segunda ejecución de conjunto de pruebas):
 
 Cada uno preparó sus casos de prueba para probar el feature del otro.
+
+***
+
+### Evidencia pruebas
+
+Los detalles de la evidencia de las pruebas se encuentran en los PR (estos contienen pantallazos de lo probado para verificar que está todo en orden).
+
+<img width="1299" height="648" alt="image" src="https://github.com/user-attachments/assets/cc719a8e-8b80-4521-a27f-d5c8f0bf4f69" />
+
+
