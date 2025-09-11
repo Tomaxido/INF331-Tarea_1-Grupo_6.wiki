@@ -57,9 +57,36 @@ Para garantizar la estabilidad del código, se aplicaron las siguientes reglas e
 
 ### Manejo de Logs
 
+***
+
 ### Convenciones utilizadas para Commits y Ramas
 
 Para las ramas feature/*, se utilizó el siguiente formato:
 
 feat(feature): descripción breve
+
+***
+
+### Problemas encontrados y como se solucionaron
+
+Durante la ejecución se la tarea, aparecieron los siguiente problemas con sus respectivas soluciones:
+
+* **Problemas menores del código**: al ir haciendo pruebas simples durante el desarrollo que fuimos solucionando estos pequeños problemas que encontramos sobre la marcha
+
+Ej: Ingresar una opción inválida o no implementada
+        elif op == -1:
+            print("Opción inválida.")
+        else:
+            print(f"(skeleton/login) elegiste opción {op}, aún no implementada.")
+            pause()
+
+* **Integración de Github en Slack**: Como ninguno sabía ocupar Slack, si bien al principio añadir la integración con Github fue sencilla, nos dimos cuenta de que no estaba mostrando los commits de las ramas que no eran `main`. Para solucionar esto Tomás descubrió que al usar este comando: 
+
+`/github subscribe Tomaxido/INF331-Tarea_1-Grupo_6 commits:*`
+
+Se activaba que se pudieran ver los commits del resto de ramas.
+
+* **Disponibilidad horaria**: Debido a que ambos estamos en feria y teníamos el primer Sprint, se nos dificultó en un principio coordinar bien las tareas que cada uno pudo hacer, pero una vez pasó el sprint pudimos definir bien eso y avanzar rápidamente con éxito.
+
+
 
