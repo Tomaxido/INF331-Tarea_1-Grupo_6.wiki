@@ -90,7 +90,7 @@ Para asegurar trazabilidad y diagnóstico sin contaminar la consola, aplicamos l
 
   ```
   2025-09-10 21:10:45,812 - INFO    - Evento creado: ('charla1','2025-02-20','charlas')
-  2025-09-10 21:12:03,041 - WARNING - Venta rechazada (sin cupos): ('showX','2025-03-01','shows')
+  2025-09-10 21:12:03,041 - WARNING - Venta rechazada (sin cupos): ('show1','2025-03-01','shows')
   2025-09-10 21:14:20,559 - ERROR   - Excepción al guardar data.json: [Errno 13] Permission denied
   ```
 
