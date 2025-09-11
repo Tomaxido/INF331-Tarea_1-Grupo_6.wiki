@@ -1,7 +1,5 @@
 ## Estrategia de Pruebas
 
-### ¿Cómo vamos a probar? ¿Quién prueba qué? ¿Haremos pruebas cruzadas?
-
 Tomamos un enfoque de pruebas incremental:
 
 1. **Pruebas manuales unitarias por funcionalidad**  
@@ -17,6 +15,8 @@ Tomamos un enfoque de pruebas incremental:
 
 De esta forma, combinamos pruebas unitarias manuales por funcionalidad con validaciones integradas al final.
 
+
+### Definición de pruebas
 
 En base a los requerimientos definimos las siguientes pruebas:
 
