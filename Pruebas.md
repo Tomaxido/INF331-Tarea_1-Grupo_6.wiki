@@ -56,4 +56,15 @@ Los detalles de la evidencia de las pruebas se encuentran en los PR (estos conti
 
 <img width="1299" height="648" alt="image" src="https://github.com/user-attachments/assets/cc719a8e-8b80-4521-a27f-d5c8f0bf4f69" />
 
+***
+### Greentest
 
+* Ejecutamos un Ciclo de Pruebas en Greentest, se le envió invitación al profesor para formar parte del proyecto como miembro a su correo:
+<img width="1919" height="990" alt="image" src="https://github.com/user-attachments/assets/832dc376-1de1-4886-b220-2590f56d73e9" />
+<img width="457" height="486" alt="image" src="https://github.com/user-attachments/assets/f8fc59b3-ca5a-4400-9a94-dab79b010809" />
+
+* Panel con las pruebas realizadas:
+<img width="1919" height="988" alt="image" src="https://github.com/user-attachments/assets/76a29cb9-a69b-4530-b75b-3862ffa7aeda" />
+
+* Todas las pruebas resultaron exitosas, se adjuntó en el comentario de cada prueba la evidencia.
+<img width="763" height="625" alt="image" src="https://github.com/user-attachments/assets/372338b7-6762-4252-a5a2-277ce2dcd96b" />
