@@ -33,3 +33,17 @@ En base a los requerimientos definimos las siguientes pruebas:
 | T09 | Devolver con cupos<cupos_max               | Aumenta en 1                                          | Aumenta en 1                                          | Éxito         |
 | T10 | Devolver con cupos==cupos_max              | Rechazo                                               | Rechazo                                               | Éxito         |
 | T11 | Reporte                                    | Total, suma de cupos y agotados correctos             | Total, suma de cupos y agotados correctos             | Éxito         |
+
+
+***
+
+
+### Preparación y ejecución de Pruebas
+
+* **Ciclo de pruebas 1** (Primera ejecución de conjunto de pruebas):
+
+Cada uno preparó sus casos de prueba, los cuales se probaron individualmente en el feature que programó del software.
+
+* **Ciclo de pruebas 2 **(Segunda ejecución de conjunto de pruebas):
+
+Cada uno preparó sus casos de prueba para probar el feature del otro.
