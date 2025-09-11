@@ -22,7 +22,7 @@ En base a los requerimientos definimos las siguientes pruebas:
 
 | Id  | Acción                                     | Esperado                                              | Resultado Obtenido                                     | Fallo o Éxito |
 |-----|--------------------------------------------|-------------------------------------------------------|--------------------------------------------------------|---------------|
-| T01 | Crear evento único                         | Alta OK, aparece al listar                            | Alta OK, aparece al listar                             | Éxito         |
+| T01 | Crear evento único                         | Aparece al listar                            | Aparece al listar                             | Éxito         |
 | T02 | Crear duplicado (misma (nombre,fecha,categoría)) | Rechazo con mensaje                                   | Rechazo con mensaje                                    | Éxito         |
 | T03 | Editar cambiando a clave compuesta duplicada | Rechazo                                              | Rechazo                                               | Éxito         |
 | T04 | Filtro por nombre "charla"                 | Solo nombres que contengan "charla"                   | Solo nombres que contengan "charla"                   | Éxito         |
